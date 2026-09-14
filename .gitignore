@@ -1,4 +1,3 @@
-.env
 __pycache__/
 *.pyc
 
@@ -7,3 +6,5 @@ processed/*
 state/*
 email_log.csv
 invoices.csv
+config.bat
+node_modules
